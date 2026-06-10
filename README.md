@@ -53,35 +53,7 @@ The application runs silently in the system tray, allowing you to monitor and co
 - 🔄 **Auto-Refresh** - Status updates every 3 seconds
 - 💼 **Portable Build** - Single EXE file distribution
 
----
 
-## 📸 Screenshots
-
-<div align="center">
-
-### Dark Theme
-┌─────────────────────────────────────────┐
-│ Raptor - Firewall Management │
-│ System v2.2.0 │
-│ │
-│ ┌───────────────────────────────────┐ │
-│ │ Firewall Status │ │
-│ │ 🟢 ON │ │
-│ │ │ │
-│ │ [🟢 Enable] [🔴 Disable] │ │
-│ └───────────────────────────────────┘ │
-│ │
-│ ┌───────────────────────────────────┐ │
-│ │ 📋 Logs │ ℹ️ About │ │
-│ │───────────────────────────────────│ │
-│ │ [10:30:15] 🚀 Application Started │ │
-│ │ [10:30:20] ✅ Firewall: ON │ │
-│ └───────────────────────────────────┘ │
-│ │
-│ [🔄 Refresh] [🗑️ Clear] │
-│ [🌐 EN/FA] [🌙 Dark] [📝 Log] │
-│ [🚀 Startup] [💾 Save] │
-└─────────────────────────────────────────┘
 
 text
 
