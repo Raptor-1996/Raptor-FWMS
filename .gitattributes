@@ -1,0 +1,8 @@
+﻿* text=auto
+*.py text diff=python
+*.md text diff=markdown
+*.txt text
+*.json text
+*.ico binary
+*.png binary
+*.exe binary
