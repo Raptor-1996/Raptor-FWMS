@@ -109,20 +109,20 @@ Minimum Requirements
 
 🔧 Usage
 Basic Usage
-###Launch the application (as Administrator for full functionality)
+### Launch the application (as Administrator for full functionality)
 
-###View Status - Current firewall state displayed prominently
+### View Status - Current firewall state displayed prominently
 
-###Enable/Disable - Click the buttons to toggle firewall
+### Enable/Disable - Click the buttons to toggle firewall
 
-###System Tray - Right-click the tray icon for quick actions
+### System Tray - Right-click the tray icon for quick actions
 
-#Keyboard Shortcuts
+# Keyboard Shortcuts
 ## Action Shortcut
 Show/Hide Window>Double-click tray icon
 Exit Application>Right-click tray → Exit
 
-##Tray Menu Options
+## Tray Menu Options
 View Firewall Status - Current state displayed
 Enable/Disable Firewall - Quick toggle
 Show/Hide Window - Window visibility
@@ -132,19 +132,19 @@ Exit - Close application
 ##Language
 Click 🌐 EN/FA button to switch between English and Persian.
 
-##Theme
+## Theme
 Click 🌙 Dark / ☀️ Light button to toggle between themes.
 
-##Logging
+## Logging
 Toggle 📝 Log ✅/❌ to enable/disable activity logging.
 
-##Startup
+## Startup
 Toggle 🚀 Startup ✅/❌ to run with Windows.
 
-##Save Settings
+## Save Settings
 Click 💾 Save to persist your preferences.
 
-#📁 Project Structure
+# 📁 Project Structure
 text
 Raptor_FWMS/
 ├── main.py                  # Main application file
@@ -160,10 +160,10 @@ Raptor_FWMS/
 ├── SECURITY.md              # Security policy
 └── SYSTEM_REQUIREMENTS.md   # System requirements
 
-#🤝 Contributing
+# 🤝 Contributing
 We welcome contributions! Please see CONTRIBUTING.md for detailed guidelines.
 
-##Quick Start for Contributors
+## Quick Start for Contributors
 Fork the repository
 
 Create a feature branch (git checkout -b feature/AmazingFeature)
@@ -174,11 +174,11 @@ Push to the branch (git push origin feature/AmazingFeature)
 
 Open a Pull Request
 
-##🔒 Security
+## 🔒 Security
 For security concerns, please review our SECURITY.md policy.
 
 Important Security Notes:
-
+```
 Always run as Administrator for full functionality
 
 Application requires Windows Firewall API access
@@ -186,13 +186,15 @@ Application requires Windows Firewall API access
 No data is transmitted externally
 
 Logs are stored locally only
+```
 
-##📄 License
+## 📄 License
+```
 This project is licensed under the Apache License 2.0 - see the LICENSE file for details.
+```
 
-text
-Copyright 2026 Raptor1996
-
+## Copyright 2026 Raptor1996
+```
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
 You may obtain a copy of the License at
@@ -204,8 +206,9 @@ distributed under the License is distributed on an "AS IS" BASIS,
 WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
+```
 
-#🏆 Acknowledgments
+# 🏆 Acknowledgments
 Python Community - For amazing libraries
 
 Tkinter - GUI framework
@@ -214,7 +217,7 @@ pystray - System tray functionality
 
 Pillow - Image processing
 
-#📞 Contact & Support
+# 📞 Contact & Support
 <div align="center">
 Channel	Link
 GitHub	github.com/Raptor-1996
@@ -223,7 +226,7 @@ Issues	Report Bug
 Discussions	Q&A
 </div>
 
-#⭐ Star History
+# ⭐ Star History
 If you find this project useful, please consider giving it a star! ⭐
 
 <div align="center">
